@@ -80,8 +80,8 @@ I build games and Unity editor tools, with a focus on clean gameplay code and sm
 ## GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DenIlchy&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000&count_private=true" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DenIlchy&layout=compact&theme=github_dark&hide_border=true&bg_color=00000000" alt="Top Languages"/>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DenIlchy&theme=github_dark" alt="GitHub Stats"/>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DenIlchy&theme=github_dark" alt="Top Languages"/>
   <br/>
   <img src="https://streak-stats.demolab.com?user=DenIlchy&theme=github-dark-blue&hide_border=true&background=00000000" alt="GitHub Streak"/>
 </div>
