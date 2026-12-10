@@ -18,11 +18,11 @@ I build games and Unity editor tools, with a focus on clean gameplay code and sm
 
 ## About Me
 
-- 🎮 **1.5 years** of experience developing games with **Unity** and **C#**
-- 🖥️📱 Building games for **PC** and **mobile** platforms
-- 🛠️ Creating **Unity editor tools** that speed up development workflows
-- 🏁 Game jam participant: **GMTK Game Jam 2026**
-- 🔭 Currently working on **BlockDefenders**, a mobile game
+- **1.5 years** of experience developing games with **Unity** and **C#**
+- Building games for **PC** and **mobile** platforms
+- Creating **Unity editor tools** that speed up development workflows
+- Game jam participant: **GMTK Game Jam 2026** (team project)
+- Currently working on **BlockDefenders**, a mobile game
 
 ## Tech Stack
 
@@ -64,7 +64,7 @@ I build games and Unity editor tools, with a focus on clean gameplay code and sm
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/DenIlchy/GMTKGJ---DAGMA">DAGMA</a></h3>
-      <p>Game made for the GMTK Game Jam 2026.</p>
+      <p>Team project made for the GMTK Game Jam 2026.</p>
       <img src="https://img.shields.io/badge/Game_Jam-FA5C5C?style=flat-square" alt="Game Jam"/>
       <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#"/>
     </td>
@@ -73,9 +73,9 @@ I build games and Unity editor tools, with a focus on clean gameplay code and sm
 
 ## Game Jams
 
-| Jam | Game | Links |
-| --- | --- | --- |
-| GMTK Game Jam 2026 | DAGMA | [Source](https://github.com/DenIlchy/GMTKGJ---DAGMA) · [itch.io](https://accessd3nied.itch.io/) |
+| Jam | Game | Role | Links |
+| --- | --- | --- | --- |
+| GMTK Game Jam 2026 | DAGMA | Team project | [Source](https://github.com/DenIlchy/GMTKGJ---DAGMA) · [itch.io](https://accessd3nied.itch.io/) |
 
 ## GitHub Stats
 
