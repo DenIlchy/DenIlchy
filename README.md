@@ -22,7 +22,7 @@ I build games and Unity editor tools, with a focus on clean gameplay code and sm
 - Building games for **PC** and **mobile** platforms
 - Creating **Unity editor tools** that speed up development workflows
 - Game jam participant: **GMTK Game Jam 2026** (team project)
-- Currently working on **BlockDefenders**, a mobile game
+- Currently working on **GoblinGun**, a PC game
 
 ## Tech Stack
 
